@@ -19,7 +19,7 @@ One personal Codex agent and one direct-invocation skill for Roblox Studio and L
 - [Roblox AI Skills](https://github.com/SyphoDev-yt/roblox-ai-skills): 17 Roblox-specific skills pinned at `cf6891a952c9dff7c6d102fc4fcedac8947bb90c`. Credit: [SyphoDev on YouTube](https://www.youtube.com/@SyphoDev).
 - [Official Roblox Studio Agent Plugin](https://github.com/Roblox/roblox-studio-agent-plugin): 1 official setup skill pinned at `57d72048b1d36da3621628dc280baa86e0c6b125`.
 
-All original skill files and bundled resources are retained unmodified. Their original licenses and third-party notices apply to their respective folders; the customization here does not relicense those assets. No Blender Agent Studio plugin is included. Some Roblox AI Skills require additional tooling; review and authorize requirements before running them. This is a private personal backup, not a public distribution or a claim of authorship.
+All original skill files and bundled resources are retained unmodified. Their original licenses and third-party notices apply to their respective folders; the customization here does not relicense those assets. No Blender Agent Studio plugin is included. Some Roblox AI Skills require additional tooling; review and authorize requirements before running them. This repository is shared for free as a personal integration, not a claim of authorship. The SyphoDev skills may not be sold or placed in a paid bundle; retain their attribution and link to the original creator when sharing.
 
 ## Scope
 
