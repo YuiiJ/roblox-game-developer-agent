@@ -1,0 +1,4 @@
+LOCAL.md
+.env
+.env.*
+__pycache__/
