@@ -1,0 +1,1 @@
+InvalidOperation: Cannot invoke method. Method invocation is supported only on core types in this language mode.
